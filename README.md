@@ -1,6 +1,6 @@
 <div align="center">
 
-# Python Projects
+# Python CLI Projects
 
 ### 10 Command-Line Applications · Beginner to Intermediate
 
@@ -12,7 +12,7 @@
 [![Intermediate](https://img.shields.io/badge/Intermediate-5-7C3AED?style=for-the-badge)](#intermediate-projects)
 [![Platform](https://img.shields.io/badge/Platform-Windows_%7C_Linux-343434?style=for-the-badge&logo=gnubash&logoColor=white)](#quick-start)
 
-[![View Source](https://img.shields.io/badge/View_Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krushnakaale/python-projects)
+[![View Source](https://img.shields.io/badge/View_Source-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krushnakaale/Python-CLI-Projects)
 
 **Created and maintained by [Krushna Kale](https://github.com/krushnakaale)**
 
@@ -22,7 +22,7 @@
 
 ## Overview
 
-**Python Projects** is a curated collection of ten terminal-based applications. It starts with simple, standalone scripts and progresses to multi-module tools that use command-line arguments, persistent storage, structured error handling and unit tests.
+**Python CLI Projects** is a curated collection of ten terminal-based applications. It starts with simple, standalone scripts and progresses to multi-module tools that use command-line arguments, persistent storage, structured error handling and unit tests.
 
 This is a **CLI-only repository**, not a collection of GUI applications. The screenshots below show terminal outputs supplied with the repository.
 
@@ -59,8 +59,8 @@ This is a **CLI-only repository**, not a collection of GUI applications. The scr
 ### 1. Clone
 
 ```bash
-git clone https://github.com/krushnakaale/python-projects.git
-cd python-projects
+git clone https://github.com/krushnakaale/Python-CLI-Projects.git
+cd Python-CLI-Projects
 ```
 
 ### 2. Run a beginner script
@@ -201,7 +201,7 @@ Manage books and members with **SQLite**, issue and return loans, review overdue
 ## Repository Structure
 
 ```text
-python-projects/
+Python-CLI-Projects/
 ├── README.md
 ├── assets/
 │   └── previews/
@@ -259,13 +259,15 @@ The **Smart File Organizer** includes an [MIT License](intermediate/smart-file-o
 
 ## About the Developer
 
-**Krushna Kale — Software Developer & Technology Enthusiast**
+<div align="center">
+
+**Krushna Kale**
+
+**Aspiring Developer | AI & Technology Enthusiast**
 
 I enjoy building practical software tools that turn programming concepts into useful applications. This collection reflects my progression from Python fundamentals to modular command-line systems, data persistence, automation and automated testing.
 
 **Technical interests:** Python · Automation · CLI Applications · Databases · Software Development
-
-<div align="center">
 
 ### Connect With Me
 
